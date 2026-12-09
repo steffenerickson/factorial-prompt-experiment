@@ -1,0 +1,61 @@
+A Factorial Prompt Experiment for LLM Classification: A Worked Tutorial
+Copyright (c) 2026 Steffen Erickson
+
+This project contains three kinds of material, licensed separately.
+
+1. Code (all .py files): MIT License, reproduced below.
+2. Documentation (all README.md files): Creative Commons Attribution 4.0
+   International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+3. Data (00_data/ask_training_data.csv, and the transcript text contained in
+   01_prompt_creation/prompt_components.json, 01_prompt_creation/prompt_variants.json,
+   and 03_score_training_data/scored_training_data.csv): NOT covered by
+   either license. See "Data" below.
+
+-------------------------------------------------------------------------------
+MIT License (code)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Data
+
+The classroom transcripts were collected through the Special Education
+Research Accelerator (SERA) as part of the project Science Education
+Instruction for Elementary Students with Learning Disabilities, funded by the
+National Science Foundation under Grant No. 2201464 (Principal Investigator:
+William J. Therrien; Co-Principal Investigators: Jennifer L. Chiu, Vivian C.
+Wong, Christian T. Doabler, and Bryan G. Cook).
+
+The data (when released) are included only so that the tutorial can be run. They remain
+subject to the terms under which they were released and are not licensed for
+redistribution by this project. The transcript text is de-identified, but
+de-identification of free text cannot be guaranteed complete. Do not attempt
+to identify any person or school from the text. Any opinions, findings, and
+conclusions expressed in this material are those of the author and do not
+necessarily reflect the views of the National Science Foundation.
+
+-------------------------------------------------------------------------------
+The human labels apply the Ask category of the Science Discourse Instrument
+(SDI):
+
+Fishman, E. J., Borko, H., Osborne, J., Gomez, F., Rafanelli, S., Reigh, E.,
+Tseng, A., Million, S., & Berson, E. (2017). A practice-based professional
+development program to support scientific argumentation from evidence in the
+elementary classroom. Journal of Science Teacher Education, 28(3), 222-249.
+https://doi.org/10.1080/1046560X.2017.1302727

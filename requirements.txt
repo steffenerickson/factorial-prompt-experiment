@@ -1,0 +1,5 @@
+# Tested with Python 3.13 and the versions noted on each line.
+torch>=2.2            # tested with 2.11.0
+transformers>=5.0     # tested with 5.15.1
+pandas>=2.0           # tested with 2.2.3
+scikit-learn>=1.4     # tested with 1.6.0

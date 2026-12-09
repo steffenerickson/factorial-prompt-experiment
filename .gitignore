@@ -1,0 +1,7 @@
+# Data not yet released
+00_data/ask_training_data.csv
+
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
